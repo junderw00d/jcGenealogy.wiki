@@ -1,0 +1,1 @@
+Load.php loads PHP scripts needed for execution including MySQL configuration and user verification.
